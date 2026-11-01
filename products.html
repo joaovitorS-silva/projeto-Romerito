@@ -121,6 +121,46 @@
             </article>
           </div>
         </section>
+
+        <section class="avaliacao">
+          <h2 class="avaliacao__titulo">Deixe sua avaliação</h2>
+
+          <div class="avaliacao__cliente">
+            <div class="avatar">
+              <img
+                class="avatar__imagem"
+                src="image/imagem_hero.jpg"
+                alt="Foto de cliente da cafeteria"
+              />
+            </div>
+            <span class="avaliacao__nome">Cliente Neabi Coffee</span>
+          </div>
+
+          <form class="avaliacao__formulario">
+            <div class="campo">
+              <label class="campo__label" for="nome">Nome</label>
+              <input
+                class="campo__input"
+                id="nome"
+                name="nome"
+                type="text"
+                placeholder="Digite seu nome"
+              />
+            </div>
+
+            <div class="campo">
+              <label class="campo__label" for="mensagem">Mensagem</label>
+              <textarea
+                class="campo__input campo__input--area"
+                id="mensagem"
+                name="mensagem"
+                placeholder="Conte sua experiência"
+              ></textarea>
+            </div>
+
+            <button class="botao" type="submit">Enviar avaliação</button>
+          </form>
+        </section>
       </main>
     </div>
   </body>
