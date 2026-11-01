@@ -10,8 +10,12 @@
     <div class="container">
       <header>
         <nav class="navbar">
-          <a href="home.html">Início</a>
-          <a class="ativo">Produtos</a>
+          <a class="navbar__link" href="index.html">Início</a>
+          <a
+            class="navbar__link navbar__link--active"
+            href="products.html"
+            aria-current="page"
+          >Produtos</a>
         </nav>
       </header>
       <main>
@@ -20,103 +24,112 @@
 
           <div class="produtos__lista">
             <article class="produto-card">
-              <img src="image/expresso.jpg" alt="Expresso tradicional" />
+              <img class="produto-card__imagem" src="image/expresso.jpg" alt="Expresso tradicional" />
               <div class="produto-card__conteudo">
-                <h3>Expresso</h3>
-                <p>Um café intenso e encorpado, preparado na medida certa.</p>
+                <span class="badge">Mais pedido</span>
+                <h3 class="produto-card__titulo">Expresso</h3>
+                <p class="produto-card__descricao">Um café intenso e encorpado, preparado na medida certa.</p>
                 <span class="produto-card__preco">R$ 8,00</span>
+                <a class="botao" href="#nome">Avaliar produto</a>
               </div>
             </article>
 
             <article class="produto-card">
-              <img src="image/cappuccino.jpg" alt="Cappuccino cremoso" />
+              <img class="produto-card__imagem" src="image/cappuccino.jpg" alt="Cappuccino cremoso" />
               <div class="produto-card__conteudo">
-                <h3>Cappuccino</h3>
-                <p>
-                  Expresso, leite vaporizado e uma camada cremosa de espuma.
-                </p>
+                <span class="badge">Favorito</span>
+                <h3 class="produto-card__titulo">Cappuccino</h3>
+                <p class="produto-card__descricao">Expresso, leite vaporizado e uma camada cremosa de espuma.</p>
                 <span class="produto-card__preco">R$ 14,00</span>
+                <a class="botao" href="#nome">Avaliar produto</a>
               </div>
             </article>
 
             <article class="produto-card">
-              <img src="image/latte.jpg" alt="Latte macchiato" />
+              <img class="produto-card__imagem" src="image/latte.jpg" alt="Latte macchiato" />
               <div class="produto-card__conteudo">
-                <h3>Latte</h3>
-                <p>Leite aveludado combinado com expresso de sabor suave.</p>
+                <span class="badge">Suave</span>
+                <h3 class="produto-card__titulo">Latte</h3>
+                <p class="produto-card__descricao">Leite aveludado combinado com expresso de sabor suave.</p>
                 <span class="produto-card__preco">R$ 15,00</span>
+                <a class="botao" href="#nome">Avaliar produto</a>
               </div>
             </article>
 
             <article class="produto-card">
-              <img src="image/mocha.jpg" alt="Mocha com chocolate" />
+              <img class="produto-card__imagem" src="image/mocha.jpg" alt="Mocha com chocolate" />
               <div class="produto-card__conteudo">
-                <h3>Mocha</h3>
-                <p>
-                  Expresso, chocolate e leite cremoso em uma combinação doce.
-                </p>
+                <span class="badge">Especial</span>
+                <h3 class="produto-card__titulo">Mocha</h3>
+                <p class="produto-card__descricao">Expresso, chocolate e leite cremoso em uma combinação doce.</p>
                 <span class="produto-card__preco">R$ 16,00</span>
+                <a class="botao" href="#nome">Avaliar produto</a>
               </div>
             </article>
 
             <article class="produto-card">
-              <img src="image/americano.jpg" alt="Café americano" />
+              <img class="produto-card__imagem" src="image/americano.jpg" alt="Café americano" />
               <div class="produto-card__conteudo">
-                <h3>Americano</h3>
-                <p>Expresso diluído em água quente para um sabor mais leve.</p>
+                <span class="badge">Leve</span>
+                <h3 class="produto-card__titulo">Americano</h3>
+                <p class="produto-card__descricao">Expresso diluído em água quente para um sabor mais leve.</p>
                 <span class="produto-card__preco">R$ 10,00</span>
+                <a class="botao" href="#nome">Avaliar produto</a>
               </div>
             </article>
 
             <article class="produto-card">
-              <img src="image/cafe-gelado.jpg" alt="Café gelado" />
+              <img class="produto-card__imagem" src="image/cafe-gelado.jpg" alt="Café gelado" />
               <div class="produto-card__conteudo">
-                <h3>Café Gelado</h3>
-                <p>Expresso refrescante servido com gelo e leite.</p>
+                <span class="badge">Gelado</span>
+                <h3 class="produto-card__titulo">Café Gelado</h3>
+                <p class="produto-card__descricao">Expresso refrescante servido com gelo e leite.</p>
                 <span class="produto-card__preco">R$ 13,00</span>
+                <a class="botao" href="#nome">Avaliar produto</a>
               </div>
             </article>
 
             <article class="produto-card">
-              <img src="image/macchiato.jpg" alt="Macchiato de café" />
+              <img class="produto-card__imagem" src="image/macchiato.jpg" alt="Macchiato de café" />
               <div class="produto-card__conteudo">
-                <h3>Macchiato</h3>
-                <p>
-                  Expresso marcado por uma pequena porção de espuma de leite.
-                </p>
+                <span class="badge">Aromático</span>
+                <h3 class="produto-card__titulo">Macchiato</h3>
+                <p class="produto-card__descricao">Expresso marcado por uma pequena porção de espuma de leite.</p>
                 <span class="produto-card__preco">R$ 12,00</span>
+                <a class="botao" href="#nome">Avaliar produto</a>
               </div>
             </article>
 
             <article class="produto-card">
-              <img src="image/chocolate-quente.jpg" alt="Chocolate quente" />
+              <img class="produto-card__imagem" src="image/chocolate-quente.jpg" alt="Chocolate quente" />
               <div class="produto-card__conteudo">
-                <h3>Chocolate Quente</h3>
-                <p>
-                  Chocolate cremoso servido bem quente e finalizado com espuma.
-                </p>
+                <span class="badge">Cremoso</span>
+                <h3 class="produto-card__titulo">Chocolate Quente</h3>
+                <p class="produto-card__descricao">Chocolate cremoso servido bem quente e finalizado com espuma.</p>
                 <span class="produto-card__preco">R$ 14,00</span>
+                <a class="botao" href="#nome">Avaliar produto</a>
               </div>
             </article>
 
             <article class="produto-card">
-              <img
-                src="image/cafe-com-leite.jpg"
-                alt="Café com leite tradicional"
-              />
+              <img class="produto-card__imagem" src="image/cafe-com-leite.jpg" alt="Café com leite tradicional" />
               <div class="produto-card__conteudo">
-                <h3>Café com Leite</h3>
-                <p>A combinação clássica de café coado com leite aquecido.</p>
+                <span class="badge">Tradicional</span>
+                <h3 class="produto-card__titulo">Café com Leite</h3>
+                <p class="produto-card__descricao">A combinação clássica de café coado com leite aquecido.</p>
                 <span class="produto-card__preco">R$ 11,00</span>
+                <a class="botao" href="#nome">Avaliar produto</a>
               </div>
             </article>
 
             <article class="produto-card">
-              <img src="image/affogato.jpg" alt="Affogato com sorvete" />
+              <img class="produto-card__imagem" src="image/affogato.jpg" alt="Affogato com sorvete" />
               <div class="produto-card__conteudo">
-                <h3>Affogato</h3>
-                <p>Sorvete de creme finalizado com expresso quente.</p>
+                <span class="badge">Sobremesa</span>
+                <h3 class="produto-card__titulo">Affogato</h3>
+                <p class="produto-card__descricao">Sorvete de creme finalizado com expresso quente.</p>
                 <span class="produto-card__preco">R$ 18,00</span>
+                <a class="botao" href="#nome">Avaliar produto</a>
               </div>
             </article>
           </div>
