@@ -9,3 +9,7 @@ foi utilizando inteligenica artificial para ajudar a desenvolver o wireframe da 
 
 # dia 27/10
 foi utilizado a ia para tirar duvidas de como organizar a biblioteca sem precisar alterar as nossas páginas já prontas e sobre a separação do css e do html. mantendo tudo oque já fizemos e definimos. Foi utilizado por - Marcos Felipe.
+
+# dia 31/10 
+utilizado para escolher imagens e ajudar a produzir descrições para os produtos, que as imagens ficam no projeto romerito/image e as descrições ficam projeto romerito/products
+- João Vitor da Silva Santos 

@@ -1,31 +1,127 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Produtos | Cafeteria</title>
-    <link rel="stylesheet" href="styleproducts.css">
-</head>
-<body>
+    <link rel="stylesheet" href="styleproducts.css" />
+  </head>
+  <body>
     <div class="container">
-        <header >
-            <nav class="navbar">
-                <a href="home.html">Início</a>
-                <a class="ativo">Produtos</a>
-                <a href="reviews.html">Avaliações</a>
-                <a href="facility.html">Facility</a>
-            </nav>
-        </header>
-        <main>
-            <section class="apresentacao">
-                <div class="apresentacao-texto">
-                    <h1>Nossos Produtos</h1>
-                    <p>Descubra nossos cafés especiais, preparados com grãos selecionados.</p>
-                </div>
-                <div class="apresentacao-imagem">
-                </div>
-            </section>
-        </main>
+      <header>
+        <nav class="navbar">
+          <a href="home.html">Início</a>
+          <a class="ativo">Produtos</a>
+        </nav>
+      </header>
+      <main>
+        <section class="produtos">
+          <h2 class="produtos__titulo">Nosso cardápio</h2>
+
+          <div class="produtos__lista">
+            <article class="produto-card">
+              <img src="image/expresso.jpg" alt="Expresso tradicional" />
+              <div class="produto-card__conteudo">
+                <h3>Expresso</h3>
+                <p>Um café intenso e encorpado, preparado na medida certa.</p>
+                <span class="produto-card__preco">R$ 8,00</span>
+              </div>
+            </article>
+
+            <article class="produto-card">
+              <img src="image/cappuccino.jpg" alt="Cappuccino cremoso" />
+              <div class="produto-card__conteudo">
+                <h3>Cappuccino</h3>
+                <p>
+                  Expresso, leite vaporizado e uma camada cremosa de espuma.
+                </p>
+                <span class="produto-card__preco">R$ 14,00</span>
+              </div>
+            </article>
+
+            <article class="produto-card">
+              <img src="image/latte.jpg" alt="Latte macchiato" />
+              <div class="produto-card__conteudo">
+                <h3>Latte</h3>
+                <p>Leite aveludado combinado com expresso de sabor suave.</p>
+                <span class="produto-card__preco">R$ 15,00</span>
+              </div>
+            </article>
+
+            <article class="produto-card">
+              <img src="image/mocha.jpg" alt="Mocha com chocolate" />
+              <div class="produto-card__conteudo">
+                <h3>Mocha</h3>
+                <p>
+                  Expresso, chocolate e leite cremoso em uma combinação doce.
+                </p>
+                <span class="produto-card__preco">R$ 16,00</span>
+              </div>
+            </article>
+
+            <article class="produto-card">
+              <img src="image/americano.jpg" alt="Café americano" />
+              <div class="produto-card__conteudo">
+                <h3>Americano</h3>
+                <p>Expresso diluído em água quente para um sabor mais leve.</p>
+                <span class="produto-card__preco">R$ 10,00</span>
+              </div>
+            </article>
+
+            <article class="produto-card">
+              <img src="image/cafe-gelado.jpg" alt="Café gelado" />
+              <div class="produto-card__conteudo">
+                <h3>Café Gelado</h3>
+                <p>Expresso refrescante servido com gelo e leite.</p>
+                <span class="produto-card__preco">R$ 13,00</span>
+              </div>
+            </article>
+
+            <article class="produto-card">
+              <img src="image/macchiato.jpg" alt="Macchiato de café" />
+              <div class="produto-card__conteudo">
+                <h3>Macchiato</h3>
+                <p>
+                  Expresso marcado por uma pequena porção de espuma de leite.
+                </p>
+                <span class="produto-card__preco">R$ 12,00</span>
+              </div>
+            </article>
+
+            <article class="produto-card">
+              <img src="image/chocolate-quente.jpg" alt="Chocolate quente" />
+              <div class="produto-card__conteudo">
+                <h3>Chocolate Quente</h3>
+                <p>
+                  Chocolate cremoso servido bem quente e finalizado com espuma.
+                </p>
+                <span class="produto-card__preco">R$ 14,00</span>
+              </div>
+            </article>
+
+            <article class="produto-card">
+              <img
+                src="image/cafe-com-leite.jpg"
+                alt="Café com leite tradicional"
+              />
+              <div class="produto-card__conteudo">
+                <h3>Café com Leite</h3>
+                <p>A combinação clássica de café coado com leite aquecido.</p>
+                <span class="produto-card__preco">R$ 11,00</span>
+              </div>
+            </article>
+
+            <article class="produto-card">
+              <img src="image/affogato.jpg" alt="Affogato com sorvete" />
+              <div class="produto-card__conteudo">
+                <h3>Affogato</h3>
+                <p>Sorvete de creme finalizado com expresso quente.</p>
+                <span class="produto-card__preco">R$ 18,00</span>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
     </div>
-</body>
+  </body>
 </html>
