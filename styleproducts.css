@@ -59,39 +59,6 @@ body {
   border-radius: 20px;
 }
 
-.apresentacao {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 40px;
-  padding: 55px 50px;
-  background-color: #faf7f4;
-}
-
-.apresentacao-texto {
-  flex: 1;
-}
-
-.apresentacao h1 {
-  font-family: Georgia, serif;
-  font-size: 58px;
-  color: #6b2e08;
-  margin-bottom: 20px;
-}
-
-.apresentacao p {
-  font-size: 16px;
-  color: #8c7568;
-  line-height: 1.8;
-  max-width: 440px;
-}
-
-.apresentacao-imagem {
-  width: 40%;
-  height: 260px;
-  background-color: #f4eeea;
-  border-radius: 20px;
-}
 
 .produtos {
   padding: 55px 50px;
