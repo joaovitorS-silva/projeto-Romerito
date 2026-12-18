@@ -5,134 +5,40 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Produtos | Cafeteria</title>
     <link rel="stylesheet" href="styleproducts.css" />
+    <script src="script.js" defer></script>
   </head>
   <body>
     <div class="container">
       <header>
         <nav class="navbar">
           <a class="navbar__link" href="index.html">Início</a>
-          <a
-            class="navbar__link navbar__link--active"
-            href="products.html"
-            aria-current="page"
-          >Produtos</a>
+          <a class="navbar__link navbar__link--active" href="products.html" aria-current="page">Produtos</a>
         </nav>
       </header>
       <main>
         <section class="produtos">
           <h2 class="produtos__titulo">Nosso cardápio</h2>
 
-          <div class="produtos__lista">
-            <article class="produto-card">
-              <img class="produto-card__imagem" src="image/expresso.jpg" alt="Expresso tradicional" />
-              <div class="produto-card__conteudo">
-                <span class="badge">Mais pedido</span>
-                <h3 class="produto-card__titulo">Expresso</h3>
-                <p class="produto-card__descricao">Um café intenso e encorpado, preparado na medida certa.</p>
-                <span class="produto-card__preco">R$ 8,00</span>
-                <a class="botao" href="#nome">Avaliar produto</a>
-              </div>
-            </article>
+          <form class="busca" id="formulario-busca" role="search">
+            <label class="campo__label" for="busca">Pesquisar produtos</label>
+            <div class="busca__controles">
+              <input
+                class="campo__input"
+                id="busca"
+                name="busca"
+                type="search"
+                placeholder="Ex.: cappuccino"
+                autocomplete="off"
+              />
+              <button class="botao" type="submit">Buscar</button>
+              <button class="botao botao--secundario" id="limpar-busca" type="button">Ver todos</button>
+            </div>
+            <p class="busca__mensagem" id="mensagem-busca" role="status" aria-live="polite">
+              Exibindo todos os produtos.
+            </p>
+          </form>
 
-            <article class="produto-card">
-              <img class="produto-card__imagem" src="image/cappuccino.jpg" alt="Cappuccino cremoso" />
-              <div class="produto-card__conteudo">
-                <span class="badge">Favorito</span>
-                <h3 class="produto-card__titulo">Cappuccino</h3>
-                <p class="produto-card__descricao">Expresso, leite vaporizado e uma camada cremosa de espuma.</p>
-                <span class="produto-card__preco">R$ 14,00</span>
-                <a class="botao" href="#nome">Avaliar produto</a>
-              </div>
-            </article>
-
-            <article class="produto-card">
-              <img class="produto-card__imagem" src="image/latte.jpg" alt="Latte macchiato" />
-              <div class="produto-card__conteudo">
-                <span class="badge">Suave</span>
-                <h3 class="produto-card__titulo">Latte</h3>
-                <p class="produto-card__descricao">Leite aveludado combinado com expresso de sabor suave.</p>
-                <span class="produto-card__preco">R$ 15,00</span>
-                <a class="botao" href="#nome">Avaliar produto</a>
-              </div>
-            </article>
-
-            <article class="produto-card">
-              <img class="produto-card__imagem" src="image/mocha.jpg" alt="Mocha com chocolate" />
-              <div class="produto-card__conteudo">
-                <span class="badge">Especial</span>
-                <h3 class="produto-card__titulo">Mocha</h3>
-                <p class="produto-card__descricao">Expresso, chocolate e leite cremoso em uma combinação doce.</p>
-                <span class="produto-card__preco">R$ 16,00</span>
-                <a class="botao" href="#nome">Avaliar produto</a>
-              </div>
-            </article>
-
-            <article class="produto-card">
-              <img class="produto-card__imagem" src="image/americano.jpg" alt="Café americano" />
-              <div class="produto-card__conteudo">
-                <span class="badge">Leve</span>
-                <h3 class="produto-card__titulo">Americano</h3>
-                <p class="produto-card__descricao">Expresso diluído em água quente para um sabor mais leve.</p>
-                <span class="produto-card__preco">R$ 10,00</span>
-                <a class="botao" href="#nome">Avaliar produto</a>
-              </div>
-            </article>
-
-            <article class="produto-card">
-              <img class="produto-card__imagem" src="image/cafe-gelado.jpg" alt="Café gelado" />
-              <div class="produto-card__conteudo">
-                <span class="badge">Gelado</span>
-                <h3 class="produto-card__titulo">Café Gelado</h3>
-                <p class="produto-card__descricao">Expresso refrescante servido com gelo e leite.</p>
-                <span class="produto-card__preco">R$ 13,00</span>
-                <a class="botao" href="#nome">Avaliar produto</a>
-              </div>
-            </article>
-
-            <article class="produto-card">
-              <img class="produto-card__imagem" src="image/macchiato.jpg" alt="Macchiato de café" />
-              <div class="produto-card__conteudo">
-                <span class="badge">Aromático</span>
-                <h3 class="produto-card__titulo">Macchiato</h3>
-                <p class="produto-card__descricao">Expresso marcado por uma pequena porção de espuma de leite.</p>
-                <span class="produto-card__preco">R$ 12,00</span>
-                <a class="botao" href="#nome">Avaliar produto</a>
-              </div>
-            </article>
-
-            <article class="produto-card">
-              <img class="produto-card__imagem" src="image/chocolate-quente.jpg" alt="Chocolate quente" />
-              <div class="produto-card__conteudo">
-                <span class="badge">Cremoso</span>
-                <h3 class="produto-card__titulo">Chocolate Quente</h3>
-                <p class="produto-card__descricao">Chocolate cremoso servido bem quente e finalizado com espuma.</p>
-                <span class="produto-card__preco">R$ 14,00</span>
-                <a class="botao" href="#nome">Avaliar produto</a>
-              </div>
-            </article>
-
-            <article class="produto-card">
-              <img class="produto-card__imagem" src="image/cafe-com-leite.jpg" alt="Café com leite tradicional" />
-              <div class="produto-card__conteudo">
-                <span class="badge">Tradicional</span>
-                <h3 class="produto-card__titulo">Café com Leite</h3>
-                <p class="produto-card__descricao">A combinação clássica de café coado com leite aquecido.</p>
-                <span class="produto-card__preco">R$ 11,00</span>
-                <a class="botao" href="#nome">Avaliar produto</a>
-              </div>
-            </article>
-
-            <article class="produto-card">
-              <img class="produto-card__imagem" src="image/affogato.jpg" alt="Affogato com sorvete" />
-              <div class="produto-card__conteudo">
-                <span class="badge">Sobremesa</span>
-                <h3 class="produto-card__titulo">Affogato</h3>
-                <p class="produto-card__descricao">Sorvete de creme finalizado com expresso quente.</p>
-                <span class="produto-card__preco">R$ 18,00</span>
-                <a class="botao" href="#nome">Avaliar produto</a>
-              </div>
-            </article>
-          </div>
+          <div class="produtos__lista" aria-live="polite"></div>
         </section>
 
         <section class="avaliacao">
@@ -149,32 +55,33 @@
             <span class="avaliacao__nome">Cliente Neabi Coffee</span>
           </div>
 
-          <form class="avaliacao__formulario">
+          <form class="avaliacao__formulario" id="formulario-avaliacao">
             <div class="campo">
               <label class="campo__label" for="nome">Nome</label>
-              <input
-                class="campo__input"
-                id="nome"
-                name="nome"
-                type="text"
-                placeholder="Digite seu nome"
-              />
+              <input class="campo__input" id="nome" name="nome" type="text" placeholder="Digite seu nome" required />
             </div>
 
             <div class="campo">
               <label class="campo__label" for="mensagem">Mensagem</label>
-              <textarea
-                class="campo__input campo__input--area"
-                id="mensagem"
-                name="mensagem"
-                placeholder="Conte sua experiência"
-              ></textarea>
+              <textarea class="campo__input campo__input--area" id="mensagem" name="mensagem" placeholder="Conte sua experiência" required></textarea>
             </div>
 
             <button class="botao" type="submit">Enviar avaliação</button>
+            <p id="mensagem-avaliacao" role="status" aria-live="polite"></p>
           </form>
         </section>
       </main>
     </div>
+    <script>
+      // A avaliação é demonstrativa: não é enviada para um servidor.
+      const formularioAvaliacao = document.querySelector("#formulario-avaliacao");
+      const mensagemAvaliacao = document.querySelector("#mensagem-avaliacao");
+
+      formularioAvaliacao.addEventListener("submit", (evento) => {
+        evento.preventDefault();
+        mensagemAvaliacao.textContent = "Obrigado pela sua avaliação! (Demonstração)";
+        formularioAvaliacao.reset();
+      });
+    </script>
   </body>
 </html>
